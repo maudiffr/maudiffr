@@ -1,6 +1,6 @@
 ### Hi, I'm Manuel 👋
 
-Software development student at **42 Nice** (France), looking for a 4–6 month internship from January 2027 in Nice / Sophia Antipolis.
+Software development student at **42 Nice** (France), looking for a 4–6 month internship in Nice / Sophia Antipolis, available from January 2027.
 
 I build and ship web apps with real users, using Claude Code as a daily tool while keeping ownership of architecture, deployment, security and debugging. My foundations come from 42's C/C++ curriculum: systems, networking, assembly and OpenGL.
 
